@@ -1,8 +1,7 @@
 # Known publicly available recipe repository
 
 You can use these recipes as templates for your own using the ``kameleon
-template repo add`` command. See
-http://kameleon.imag.fr/getting_started.html#create-a-new-recipe-from-template
+template repo add`` command. See the [documentation](http://kameleon.imag.fr/getting_started.html#create-a-new-recipe-from-template)
 for more details.
 
 * The default Kameleon templates:  
