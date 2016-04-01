@@ -5,22 +5,22 @@ template repo add`` command. See
 http://kameleon.imag.fr/getting_started.html#create-a-new-recipe-from-template
 for more details.
 
-* The default Kameleon templates:
+* The default Kameleon templates:  
   https://github.com/oar-team/kameleon-recipes
 
 * The bootstrap Kameleon templates that are building the different
-  distribution from scratch (will probably be merged with kameleon-recipe):
+  distribution from scratch (will probably be merged with kameleon-recipe):  
   https://github.com/oar-team/kameleon-bootstrap-recipes
 
 * Batsim environment recipes: Use to develop Batsim and provide
-  reproducible experiment environment:
+  reproducible experiment environment:  
   https://github.com/oar-team/batsim-env-recipes
 
-* Recipes used by the Grid'5000 testbed:
+* Recipes used by the Grid'5000 testbed:  
   https://github.com/grid5000/environments-recipes
 
-* The personal repository of one of the maintainer of kameleon:
+* The personal repository of one of the maintainer of kameleon:  
   https://github.com/mickours/my_kameleon_recipes
 
-* Kameleon recipes to be used with Distem Emulator distem.gforge.inria.fr
+* Kameleon recipes to be used with Distem Emulator distem.gforge.inria.fr:  
   https://github.com/camilo1729/distem-recipes
