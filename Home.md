@@ -23,3 +23,6 @@ for more details.
 
 * Kameleon recipes to be used with Distem Emulator distem.gforge.inria.fr:  
   https://github.com/camilo1729/distem-recipes
+
+* Kameleon recipes for OAR docker development tool:
+  https://github.com/oar-team/oar-docker/tree/master/kameleon
