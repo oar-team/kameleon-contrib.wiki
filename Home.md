@@ -26,3 +26,6 @@ for more details.
 
 * Kameleon recipes for OAR docker development tool:
   https://github.com/oar-team/oar-docker/tree/master/kameleon
+
+* G5k image with ParaView/Catalyst  installed for running experiments.
+  https://github.com/lrahmani/paraview-catalyst-g5k
